@@ -1,0 +1,143 @@
+body{
+background:#121212;
+color:white;
+font-family:sans-serif;
+margin:0;
+}
+
+.container{
+display:flex;
+height:100vh;
+}
+
+
+.sidebar{
+width:220px;
+background:#1e1e1e;
+padding:20px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.sidebar button{
+background:#2a2a2a;
+border:none;
+color:white;
+padding:12px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.sidebar button:hover{
+background:#1db9a6;
+}
+
+
+.vinyl-list{
+width:200px;
+background:#181818;
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:25px;
+padding:20px;
+overflow-y:auto;
+}
+
+.vinyl img{
+width:120px;
+cursor:pointer;
+transition:0.4s;
+}
+
+.vinyl img:hover{
+transform:scale(1.1);
+}
+
+
+.player{
+flex:1;
+display:flex;
+flex-direction:column;
+justify-content:flex-end;
+align-items:center;
+padding-bottom:50px;
+}
+
+.turntable{
+position:relative;
+width:400px;
+height:400px;
+background:#222;
+border-radius:20px;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.record-slot img{
+width:260px;
+animation:none;
+}
+
+.spin{
+animation:spin 3s linear infinite;
+}
+
+@keyframes spin{
+from{transform:rotate(0)}
+to{transform:rotate(360deg)}
+}
+
+
+.needle{
+position:absolute;
+top:-40px;
+right:60px;
+width: 80px;;
+transform:rotate(-20deg);
+transition:0.6s;
+}
+
+.needle.play{
+transform:rotate(10deg);
+}
+
+.controls{
+margin-top:20px;
+}
+
+.controls button{
+font-size:20px;
+background:#1db9a6;
+border:none;
+padding:10px 20px;
+border-radius:10px;
+cursor:pointer;
+}
+
+
+.register-card{
+background:#1e1e1e;
+width:300px;
+margin:100px auto;
+padding:30px;
+border-radius:20px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.register-card input{
+padding:10px;
+border-radius:8px;
+border:none;
+}
+
+.register-card button{
+background:#1db9a6;
+border:none;
+padding:10px;
+border-radius:10px;
+}
